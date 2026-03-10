@@ -1,0 +1,16 @@
+{
+  "name": "restaurant-management",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "api": "npm --prefix backend run dev",
+    "client": "npm --prefix frontend run dev",
+    "start": "npm --prefix backend start"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.1.1",
+    "react-router-dom": "^7.13.1"
+  }
+}

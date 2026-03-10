@@ -1,0 +1,14 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix restaurant-management run dev",
+    "build": "npm --prefix restaurant-management run build",
+    "lint": "npm --prefix restaurant-management run lint",
+    "start": "npm --prefix restaurant-management run preview"
+  },
+  "dependencies": {
+    "axios": "^1.13.6"
+  }
+}
